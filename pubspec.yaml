@@ -3,9 +3,15 @@ description: >-
   Comprehensive device security checks for Flutter apps — root/jailbreak,
   emulator, hooking frameworks, VPN, biometrics, and more.
 version: 0.1.0
-homepage: https://github.com/ArkFlutterPlaza/real_device
-repository: https://github.com/ArkFlutterPlaza/real_device
-issue_tracker: https://github.com/ArkFlutterPlaza/real_device/issues
+homepage: https://github.com/FlutterPlaza/real_device
+repository: https://github.com/FlutterPlaza/real_device
+issue_tracker: https://github.com/FlutterPlaza/real_device/issues
+topics:
+  - security
+  - root-detection
+  - jailbreak-detection
+  - device-integrity
+  - biometrics
 
 environment:
   sdk: ^3.10.9

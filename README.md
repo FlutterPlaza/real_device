@@ -7,7 +7,7 @@
 
 > Screen capture, screen recording, and overlay/tapjacking detection are handled separately by [no_screenshot](https://pub.dev/packages/no_screenshot).
 
-![real_device demo](https://raw.githubusercontent.com/ArkFlutterPlaza/real_device/main/doc/demo.gif)
+![real_device demo](https://raw.githubusercontent.com/FlutterPlaza/real_device/main/doc/demo.gif)
 
 ---
 
@@ -85,7 +85,7 @@ final attestKeyId = await RealDevice.instance.getAppAttestKeyId();
 
 ### Device Integrity
 
-![Device integrity checks](https://raw.githubusercontent.com/ArkFlutterPlaza/real_device/main/doc/device_integrity.gif)
+![Device integrity checks](https://raw.githubusercontent.com/FlutterPlaza/real_device/main/doc/device_integrity.gif)
 
 | Check | Android | iOS | Getter |
 |-------|:-------:|:---:|--------|
@@ -104,7 +104,7 @@ final attestKeyId = await RealDevice.instance.getAppAttestKeyId();
 
 ### App Tampering
 
-![App tampering checks](https://raw.githubusercontent.com/ArkFlutterPlaza/real_device/main/doc/app_tampering.gif)
+![App tampering checks](https://raw.githubusercontent.com/FlutterPlaza/real_device/main/doc/app_tampering.gif)
 
 | Check | Android | iOS | Getter |
 |-------|:-------:|:---:|--------|
@@ -116,7 +116,7 @@ final attestKeyId = await RealDevice.instance.getAppAttestKeyId();
 
 ### Network Environment
 
-![Network environment checks](https://raw.githubusercontent.com/ArkFlutterPlaza/real_device/main/doc/network_environment.gif)
+![Network environment checks](https://raw.githubusercontent.com/FlutterPlaza/real_device/main/doc/network_environment.gif)
 
 | Check | Android | iOS | Getter |
 |-------|:-------:|:---:|--------|

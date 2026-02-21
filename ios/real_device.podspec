@@ -6,7 +6,7 @@ Pod::Spec.new do |s|
 Comprehensive device security checks for Flutter apps — root/jailbreak,
 emulator, hooking frameworks, VPN, biometrics, and more.
                        DESC
-  s.homepage         = 'https://github.com/ArkFlutterPlaza/real_device'
+  s.homepage         = 'https://github.com/FlutterPlaza/real_device'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'FlutterPlaza' => 'info@flutterplaza.com' }
   s.source           = { :path => '.' }
