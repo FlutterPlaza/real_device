@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="com.flutterplaza.real_device">
+
+  <!-- Optional permissions — the plugin works without these but some checks
+       return limited results when the host app has not declared them. -->
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.NFC" android:required="false" />
+
+</manifest>
