@@ -1,11 +1,21 @@
 /// Status of biometric and identity checks.
 class BiometricIdentityStatus {
+  /// Whether biometric hardware (fingerprint, face) is present.
   final bool? isBiometricHardwarePresent;
+
+  /// Whether biometrics are enrolled on the device.
   final bool? isBiometricEnrolled;
+
+  /// Whether a device passcode (PIN, pattern, password) is set.
   final bool? isDevicePasscodeSet;
+
+  /// Whether a SIM card is present.
   final bool? isSimPresent;
+
+  /// Whether the device has multiple user profiles.
   final bool? hasMultipleUserProfiles;
 
+  /// Creates a [BiometricIdentityStatus] with the given check results.
   const BiometricIdentityStatus({
     this.isBiometricHardwarePresent,
     this.isBiometricEnrolled,
@@ -21,6 +31,7 @@ class BiometricIdentityStatus {
     return true;
   }
 
+  /// Creates a [BiometricIdentityStatus] from a platform channel [map].
   factory BiometricIdentityStatus.fromMap(Map<String, dynamic> map) {
     return BiometricIdentityStatus(
       isBiometricHardwarePresent: map['isBiometricHardwarePresent'] as bool?,
@@ -31,6 +42,7 @@ class BiometricIdentityStatus {
     );
   }
 
+  /// Converts this status to a [Map] for platform channel serialization.
   Map<String, dynamic> toMap() {
     return {
       'isBiometricHardwarePresent': isBiometricHardwarePresent,

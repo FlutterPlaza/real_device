@@ -5,7 +5,9 @@ import 'models/device_security_report.dart';
 import 'models/security_config.dart';
 import 'real_device_platform_interface.dart';
 
+/// Method channel implementation of [RealDevicePlatform].
 class MethodChannelRealDevice extends RealDevicePlatform {
+  /// The method channel used to communicate with native platforms.
   final MethodChannel _channel = const MethodChannel(kMethodChannelName);
 
   @override

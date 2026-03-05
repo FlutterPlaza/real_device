@@ -18,6 +18,7 @@ class SecurityConfig {
   /// Whether to skip all hardware checks.
   final bool skipHardware;
 
+  /// Creates a [SecurityConfig] to control which checks to run.
   const SecurityConfig({
     this.skipChecks = const {},
     this.skipDeviceIntegrity = false,
@@ -27,6 +28,7 @@ class SecurityConfig {
     this.skipHardware = false,
   });
 
+  /// Converts this config to a [Map] for platform channel serialization.
   Map<String, dynamic> toMap() {
     return {
       'skipChecks': skipChecks.toList(),

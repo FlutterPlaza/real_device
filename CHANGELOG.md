@@ -1,3 +1,7 @@
+## 0.1.1
+
+* Add dartdoc comments to all public API elements for pub.dev documentation score.
+
 ## 0.1.0
 
 * Initial public release.

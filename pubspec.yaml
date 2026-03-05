@@ -2,7 +2,7 @@ name: real_device
 description: >-
   Comprehensive device security checks for Flutter apps — root/jailbreak,
   emulator, hooking frameworks, VPN, biometrics, and more.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/FlutterPlaza/real_device
 repository: https://github.com/FlutterPlaza/real_device
 issue_tracker: https://github.com/FlutterPlaza/real_device/issues

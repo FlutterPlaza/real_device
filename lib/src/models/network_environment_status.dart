@@ -1,10 +1,18 @@
 /// Status of network environment checks.
 class NetworkEnvironmentStatus {
+  /// Whether a VPN connection is active.
   final bool? isVpnActive;
+
+  /// Whether an HTTP proxy is configured.
   final bool? isProxyConfigured;
+
+  /// Whether mock location is enabled.
   final bool? isMockLocationEnabled;
+
+  /// The offset in milliseconds between device time and actual time.
   final int? timeManipulationOffsetMs;
 
+  /// Creates a [NetworkEnvironmentStatus] with the given check results.
   const NetworkEnvironmentStatus({
     this.isVpnActive,
     this.isProxyConfigured,
@@ -25,6 +33,7 @@ class NetworkEnvironmentStatus {
     return true;
   }
 
+  /// Creates a [NetworkEnvironmentStatus] from a platform channel [map].
   factory NetworkEnvironmentStatus.fromMap(Map<String, dynamic> map) {
     return NetworkEnvironmentStatus(
       isVpnActive: map['isVpnActive'] as bool?,
@@ -34,6 +43,7 @@ class NetworkEnvironmentStatus {
     );
   }
 
+  /// Converts this status to a [Map] for platform channel serialization.
   Map<String, dynamic> toMap() {
     return {
       'isVpnActive': isVpnActive,

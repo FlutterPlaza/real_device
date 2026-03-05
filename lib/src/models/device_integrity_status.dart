@@ -1,15 +1,33 @@
 /// Status of device integrity checks.
 class DeviceIntegrityStatus {
+  /// Whether the device is rooted (Android).
   final bool? isRooted;
+
+  /// Whether the device is jailbroken (iOS).
   final bool? isJailbroken;
+
+  /// Whether the app is running on an emulator (Android).
   final bool? isEmulator;
+
+  /// Whether the app is running on a simulator (iOS).
   final bool? isSimulator;
+
+  /// Whether developer options are enabled (Android).
   final bool? isDeveloperOptionsEnabled;
+
+  /// Whether ADB (Android Debug Bridge) is enabled.
   final bool? isAdbEnabled;
+
+  /// Whether the bootloader is unlocked (Android).
   final bool? isBootloaderUnlocked;
+
+  /// Whether the device is running a custom ROM (Android).
   final bool? isCustomRom;
+
+  /// Whether SELinux is in enforcing mode (Android).
   final bool? isSeLinuxEnforcing;
 
+  /// Creates a [DeviceIntegrityStatus] with the given check results.
   const DeviceIntegrityStatus({
     this.isRooted,
     this.isJailbroken,
@@ -42,6 +60,7 @@ class DeviceIntegrityStatus {
     return true;
   }
 
+  /// Creates a [DeviceIntegrityStatus] from a platform channel [map].
   factory DeviceIntegrityStatus.fromMap(Map<String, dynamic> map) {
     return DeviceIntegrityStatus(
       isRooted: map['isRooted'] as bool?,
@@ -56,6 +75,7 @@ class DeviceIntegrityStatus {
     );
   }
 
+  /// Converts this status to a [Map] for platform channel serialization.
   Map<String, dynamic> toMap() {
     return {
       'isRooted': isRooted,

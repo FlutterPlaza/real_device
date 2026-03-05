@@ -1,9 +1,15 @@
 /// Status of hardware-related checks.
 class HardwareStatus {
+  /// Whether external input devices (keyboard, mouse) are connected.
   final bool? hasExternalInputDevices;
+
+  /// Whether NFC is enabled on the device.
   final bool? isNfcEnabled;
+
+  /// Whether the camera hardware appears authentic.
   final bool? isCameraAuthentic;
 
+  /// Creates a [HardwareStatus] with the given check results.
   const HardwareStatus({
     this.hasExternalInputDevices,
     this.isNfcEnabled,
@@ -17,6 +23,7 @@ class HardwareStatus {
     return true;
   }
 
+  /// Creates a [HardwareStatus] from a platform channel [map].
   factory HardwareStatus.fromMap(Map<String, dynamic> map) {
     return HardwareStatus(
       hasExternalInputDevices: map['hasExternalInputDevices'] as bool?,
@@ -25,6 +32,7 @@ class HardwareStatus {
     );
   }
 
+  /// Converts this status to a [Map] for platform channel serialization.
   Map<String, dynamic> toMap() {
     return {
       'hasExternalInputDevices': hasExternalInputDevices,

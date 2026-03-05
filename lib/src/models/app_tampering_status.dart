@@ -1,11 +1,21 @@
 /// Status of app tampering checks.
 class AppTamperingStatus {
+  /// Whether the app signature matches the expected value.
   final bool? isSignatureValid;
+
+  /// Whether a hooking framework (e.g. Frida, Xposed) was detected.
   final bool? isHookingFrameworkDetected;
+
+  /// Whether a debugger is attached to the process.
   final bool? isDebuggerAttached;
+
+  /// Whether the app is running as a cloned/dual instance.
   final bool? isAppCloned;
+
+  /// Whether code injection was detected.
   final bool? isCodeInjectionDetected;
 
+  /// Creates an [AppTamperingStatus] with the given check results.
   const AppTamperingStatus({
     this.isSignatureValid,
     this.isHookingFrameworkDetected,
@@ -25,6 +35,7 @@ class AppTamperingStatus {
     return true;
   }
 
+  /// Creates an [AppTamperingStatus] from a platform channel [map].
   factory AppTamperingStatus.fromMap(Map<String, dynamic> map) {
     return AppTamperingStatus(
       isSignatureValid: map['isSignatureValid'] as bool?,
@@ -35,6 +46,7 @@ class AppTamperingStatus {
     );
   }
 
+  /// Converts this status to a [Map] for platform channel serialization.
   Map<String, dynamic> toMap() {
     return {
       'isSignatureValid': isSignatureValid,
